@@ -1,0 +1,26 @@
+{
+  "name": "donation-tracker-protocol",
+  "version": "1.0.0",
+  "description": "Transparent, auditable donation tracking smart contract for verifiable philanthropic disbursements.",
+  "main": "contracts/CharityTracker.sol",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "smart-contracts",
+    "charity",
+    "transparency",
+    "donations",
+    "web3"
+  ],
+  "author": "Jaishmon M",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.5"
+  }
+}
